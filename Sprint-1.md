@@ -1,1 +1,0 @@
-The first sprint is about building a basic real-time AI Chatbot.
