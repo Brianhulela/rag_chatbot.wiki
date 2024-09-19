@@ -24,32 +24,32 @@ The chatbot will:
 
 ## Key Technologies
 
-1. **React for Frontend Development**
+### 1. React for Frontend Development
 React is ideal for building modern, single-page applications. Its component-based architecture will help us create reusable and efficient UI components, such as:
 
-Chat Interface: A clean interface for users to interact with the chatbot.
-Login and Authentication Screens: Allow users to sign in via email, Google, or other providers through Firebase Authentication.
-Real-Time Chat: Integrate Firebase Firestore to display real-time chat history for a dynamic and interactive experience.
+1. Chat Interface: A clean interface for users to interact with the chatbot.
+2. Login and Authentication Screens: Allow users to sign in via email, Google, or other providers through Firebase Authentication.
+3. Real-Time Chat: Integrate Firebase Firestore to display real-time chat history for a dynamic and interactive experience.
 
-2. **Firebase for Backend**
+### 2. Firebase for Backend
 Firebase provides a fast and scalable backend solution, enabling real-time synchronization across multiple clients. In this project, Firebase will handle:
 
-Authentication: Secure user sign-in using Firebase Authentication, which supports multiple providers (Google, email/password, etc.).
-Firestore Database: Store and retrieve chat history in real time, which syncs across all user devices.
-Firebase Hosting: Deploy the application with Firebase Hosting, ensuring scalability and security.
+1. **Authentication:** Secure user sign-in using Firebase Authentication, which supports multiple providers (Google, email/password, etc.).
+2. **Firestore Database:** Store and retrieve chat history in real time, which syncs across all user devices.
+3. **Firebase Hosting:** Deploy the application with Firebase Hosting, ensuring scalability and security.
 
-3. **AWS Lambda and S3**
+### 3. AWS Lambda and S3
 While Firebase handles most of the backend, AWS can add extra scalability and features:
 
-AWS Lambda: This will enable serverless backend functions to process logging, monitor API usage, or handle any additional background tasks.
-AWS S3: Store any additional static assets like media or chat logs in a scalable, durable object storage.
+1. **AWS Lambda:** This will enable serverless backend functions to process logging, monitor API usage, or handle any additional background tasks.
+2. **AWS S3:** Store any additional static assets like media or chat logs in a scalable, durable object storage.
 
-4. **OpenAI GPT-4 API**
+### 4. OpenAI GPT-4 API
 
 The heart of the chatbot is powered by OpenAI’s GPT-4 API. With OpenAI’s recent advancements, GPT-4 offers more accurate and contextually aware responses, making it suitable for building intelligent chatbots.
 
 To integrate the GPT-4 API:
 
-Create an API key from OpenAI and manage it securely within your backend.
-The React frontend will send user prompts to your backend, where the OpenAI API call will be made.
-The GPT-4 response will be returned to the user, displayed dynamically in the chat interface.
+1. Create an API key from OpenAI and manage it securely within your backend.
+2. The React frontend will send user prompts to your backend, where the OpenAI API call will be made.
+3. The GPT-4 response will be returned to the user, displayed dynamically in the chat interface.
