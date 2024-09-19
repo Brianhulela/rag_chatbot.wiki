@@ -3,16 +3,26 @@
 ## Objective:
 
 Create the foundation of the web application, focusing on the layout, components, and user interface.
+[MUI Templates](https://mui.com/material-ui/getting-started/templates/) will be edited to fit the functionality of our application.
 
 ## Tasks:
 
-1. Set up the React App:
-2. Design the Chat UI: Design the UI using a UI Components Library like [MaterialUI (MUI)](https://mui.com/)
-3. Create Basic Routing: Add React Router for basic navigation (e.g., Login page, Chat page).
-4. Basic Styling:
+### 1. Set up the React App
 
-Use CSS/SCSS or a UI library (e.g., Material UI or TailwindCSS) for styling.
-Ensure the design is responsive (flexbox or grid layout) for mobile and desktop.
+### 2. Create Application Pages
+
+**Pages:**
+
+* **Landing:** [Landing Page Template](https://mui.com/material-ui/getting-started/templates/marketing-page/)
+* **Chat**: [Chat Page should be adopted from this dashboard template](https://mui.com/material-ui/getting-started/templates/dashboard/)
+* **Signin**: [Signin Template](https://mui.com/material-ui/getting-started/templates/sign-in/)
+* **Signup**: [Signup Template](https://mui.com/material-ui/getting-started/templates/sign-up/)
+
+**Create Basic Routing:**
+* Add React Router for basic navigation (e.g., Login page, Chat page).
+
+###  3. Design The User Interface
+* Design the UI using a UI Components Library like [MaterialUI (MUI)](https://mui.com/)
 
 ## Result:
 
