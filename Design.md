@@ -1,4 +1,4 @@
-
+![Project's Architecture Diagram](https://github.com/Brianhulela/rag_chatbot/blob/master/images/chatbot_plan.jpg)
 ## Introduction
 Chatbot applications have revolutionized how we interact with technology. From customer service to personal assistants, bots powered by AI have become integral in automating human-like interactions.
 
