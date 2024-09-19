@@ -1,3 +1,5 @@
+![Page Prototype](https://github.com/Brianhulela/rag_chatbot/blob/master/images/initial_chatbot_prototype.jpg)
+
 ## Objective:
 
 Create the foundation of the web application, focusing on the layout, components, and user interface.
