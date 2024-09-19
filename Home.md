@@ -27,9 +27,9 @@ The chatbot will:
 ### 1. React for Frontend Development
 React is ideal for building modern, single-page applications. Its component-based architecture will help us create reusable and efficient UI components, such as:
 
-1. Chat Interface: A clean interface for users to interact with the chatbot.
-2. Login and Authentication Screens: Allow users to sign in via email, Google, or other providers through Firebase Authentication.
-3. Real-Time Chat: Integrate Firebase Firestore to display real-time chat history for a dynamic and interactive experience.
+1. **Chat Interface:** A clean interface for users to interact with the chatbot.
+2.** Login and Authentication Screens:** Allow users to sign in via email, Google, or other providers through Firebase Authentication.
+3. **Real-Time Chat: Integrate Firebase** Firestore to display real-time chat history for a dynamic and interactive experience.
 
 ### 2. Firebase for Backend
 Firebase provides a fast and scalable backend solution, enabling real-time synchronization across multiple clients. In this project, Firebase will handle:
