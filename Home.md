@@ -9,10 +9,10 @@ By the end of this project, we’ll have a full-stack AI-powered chatbot using t
 ## Project Overview
 This chatbot application will be built around the following technologies, but they can be replaced by other similar technologies:
 
-* React: A powerful frontend JavaScript library for building user interfaces.
-* Firebase: A real-time backend-as-a-service to manage authentication, databases, and hosting.
-* AWS (Amazon Web Services): For handling cloud infrastructure like storage, logging, and additional compute services.
-* OpenAI GPT-4: The core language model powering the chatbot’s conversational abilities.
+* **React:** A powerful frontend JavaScript library for building user interfaces.
+* **Firebase:** A real-time backend-as-a-service to manage authentication, databases, and hosting.
+* **AWS (Amazon Web Services)**: For handling cloud infrastructure like storage, logging, and additional compute services.
+* **OpenAI GPT-4:** The core language model powering the chatbot’s conversational abilities.
 
 The chatbot will:
 
