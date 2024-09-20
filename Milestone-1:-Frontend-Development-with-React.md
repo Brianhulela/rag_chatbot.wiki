@@ -3,7 +3,8 @@
 ## Objective:
 
 Create the foundation of the web application, focusing on the layout, components, and user interface.
-[MUI Templates](https://mui.com/material-ui/getting-started/templates/) will be edited to fit the functionality of our application.
+
+[MUI Templates](https://mui.com/material-ui/getting-started/templates/) will be edited to fit the functionality of our application and to improve the appearance of the user interface.
 
 ## Tasks:
 
