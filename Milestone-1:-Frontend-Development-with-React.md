@@ -17,6 +17,8 @@ Simple HTML pages with a **basic** user interface, that are **easy-to-use** and 
 
 * **Chat**: [Chat Page should be adopted from this dashboard template](https://mui.com/material-ui/getting-started/templates/dashboard/)
 
+![Chat Page Prototype](https://github.com/Brianhulela/rag_chatbot/blob/master/images/chat-prototype.png)
+
 * **Signin**: [Signin Template](https://github.com/Brianhulela/rag_chatbot/blob/master/images/signin_prototype.png)
 
 ![Signin Page Prototype](https://github.com/Brianhulela/rag_chatbot/blob/master/images/signin_prototype.png)
