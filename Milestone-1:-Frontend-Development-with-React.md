@@ -13,25 +13,33 @@ Create the foundation of the web application, focusing on the layout, components
 
 Simple HTML pages with a **basic** user interface, that are **easy-to-use** and have **minimal** interactivity. 
 
-**Pages:**
+** Basic Pages:**
+At this point, we are only interested in creating the foundational HTML components of our application. These foundational components will be followed by CSS styles which will allow us to align the items on the pages. We are not interested in the appearance of the components like color, border, size e.t.c. We are only interested in the positioning of the components on the page.
 
-* **Chat**: [Chat Page should be adopted from this dashboard template](https://mui.com/material-ui/getting-started/templates/dashboard/)
+* **Chat**
 
-![Chat Page Prototype](https://github.com/Brianhulela/rag_chatbot/blob/master/images/chat-prototype.png)
+![Chat](https://github.com/Brianhulela/rag_chatbot/blob/master/images/chat-prototype.png)
 
-* **Signin**: [Signin Template](https://github.com/Brianhulela/rag_chatbot/blob/master/images/signin_prototype.png)
+* **Signin**
 
 ![Signin Page Prototype](https://github.com/Brianhulela/rag_chatbot/blob/master/images/signin_prototype.png)
 
-* **Signup**: [Signup Template](https://mui.com/material-ui/getting-started/templates/sign-up/)
+* **Signup**
 
 ![Signup image](https://github.com/Brianhulela/rag_chatbot/blob/master/images/signup_prototype.png)
 
 **Create Basic Routing:**
 * Add React Router for basic navigation (e.g., Login page, Chat page).
 
-###  3. Design The User Interface
-* Design the UI using a UI Components Library like [MaterialUI (MUI)](https://mui.com/)
+###  3. Design The User Interface 
+`Stretch Goal`: optional
+
+Design the UI using a UI Components Library like [MaterialUI (MUI)](https://mui.com/).
+This is to make the user interface's appearance more appealing and user friendly. The goal is to adapt the already existing [MUI Templates](https://mui.com/material-ui/getting-started/templates/) for our purposes, we are not going to write most of the styling code. Here are the templates we can use for each page.
+
+* **Chat**: [Chat Page should be adopted from this dashboard template](https://mui.com/material-ui/getting-started/templates/dashboard/)
+* **Signin**: [Signin Template](https://github.com/Brianhulela/rag_chatbot/blob/master/images/signin_prototype.png)
+* **Signup**: [Signup Template](https://mui.com/material-ui/getting-started/templates/sign-up/)
 
 ## Result:
 
