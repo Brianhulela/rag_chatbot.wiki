@@ -34,10 +34,11 @@ At this point, we are only interested in creating the foundational HTML componen
 
 ![Signup image](https://github.com/Brianhulela/rag_chatbot/blob/master/images/signup_prototype.png)
 
-**Create Basic Routing:**
-* Add React Router for basic navigation (e.g., Login page, Chat page).
+### 3. Create Basic Routing:
+* Add React Router for basic navigation.
+* Add Routes for each page.
 
-###  3. Design The User Interface 
+###  4. Design The User Interface 
 `Stretch Goal`: optional
 
 Design the UI using a UI Components Library like [MaterialUI (MUI)](https://mui.com/).
