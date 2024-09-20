@@ -9,13 +9,17 @@ Create the foundation of the web application, focusing on the layout, components
 
 ### 1. Set up the React App
 
+* Follow the Getting started [React tutorial](https://react.dev/learn) to get familiar with React
+* [HTML Tutorial](https://www.w3schools.com/html/)
+* [CSS Tutorial]((https://www.w3schools.com/css/default.asp)
+
 ### 2. Create Application Pages
 
 Simple HTML pages with a **basic** user interface, that are **easy-to-use** and have **minimal** interactivity. 
 
 **Basic Pages:**
 
-At this point, we are only interested in creating the foundational HTML components of our application. These foundational components will be followed by CSS styles which will allow us to align the items on the pages. We are not interested in the appearance of the components like color, border, size e.t.c. We are only interested in the positioning of the components on the page.
+At this point, we are only interested in creating the foundational HTML components of our application. These foundational components will be followed by CSS styles which will allow us to align the items on the pages. We are not interested in the appearance of the components like color, border, size e.t.c. We are only interested in the positioning of the components on the page. We will use [Flexbox](https://www.w3schools.com/css/css3_flexbox.asp) for this.
 
 * **Chat**
 
