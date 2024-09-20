@@ -17,11 +17,13 @@ Simple HTML pages with a **basic** user interface, that are **easy-to-use** and 
 
 * **Chat**: [Chat Page should be adopted from this dashboard template](https://mui.com/material-ui/getting-started/templates/dashboard/)
 
-* **Signin**: [Signin Template](https://mui.com/material-ui/getting-started/templates/sign-in/)
+* **Signin**: [Signin Template](https://github.com/Brianhulela/rag_chatbot/blob/master/images/signin_prototype.png)
 
 ![Signin Page Prototype](https://github.com/Brianhulela/rag_chatbot/blob/master/images/signin_prototype.png)
 
 * **Signup**: [Signup Template](https://mui.com/material-ui/getting-started/templates/sign-up/)
+
+![Signup image](https://github.com/Brianhulela/rag_chatbot/blob/master/images/signup_prototype.png)
 
 **Create Basic Routing:**
 * Add React Router for basic navigation (e.g., Login page, Chat page).
