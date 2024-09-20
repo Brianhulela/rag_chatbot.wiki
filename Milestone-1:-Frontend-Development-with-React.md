@@ -13,7 +13,8 @@ Create the foundation of the web application, focusing on the layout, components
 
 Simple HTML pages with a **basic** user interface, that are **easy-to-use** and have **minimal** interactivity. 
 
-** Basic Pages:**
+**Basic Pages:**
+
 At this point, we are only interested in creating the foundational HTML components of our application. These foundational components will be followed by CSS styles which will allow us to align the items on the pages. We are not interested in the appearance of the components like color, border, size e.t.c. We are only interested in the positioning of the components on the page.
 
 * **Chat**
