@@ -11,11 +11,16 @@ Create the foundation of the web application, focusing on the layout, components
 
 ### 2. Create Application Pages
 
+Simple HTML pages with a **basic** user interface, that are **easy-to-use** and have **minimal** interactivity. 
+
 **Pages:**
 
-* **Landing:** [Landing Page Template](https://mui.com/material-ui/getting-started/templates/marketing-page/)
 * **Chat**: [Chat Page should be adopted from this dashboard template](https://mui.com/material-ui/getting-started/templates/dashboard/)
+
 * **Signin**: [Signin Template](https://mui.com/material-ui/getting-started/templates/sign-in/)
+
+![Signin Page Prototype](https://github.com/Brianhulela/rag_chatbot/blob/master/images/signin_prototype.png)
+
 * **Signup**: [Signup Template](https://mui.com/material-ui/getting-started/templates/sign-up/)
 
 **Create Basic Routing:**
