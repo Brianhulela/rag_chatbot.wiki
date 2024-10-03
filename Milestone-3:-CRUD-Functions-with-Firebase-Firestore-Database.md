@@ -3,7 +3,7 @@
 Create a [Firebase Firestore Database](https://firebase.google.com/docs/firestore) to store user information like their chat history and personal details.
 
 * Implement the basic [CRUD](https://firebase.google.com/docs/database/web/read-and-write) functionality.
-* Add [Authorization Security Rules](https://firebase.google.com/docs/rules/rules-and-auth) restrict access to our database to authenticated users. Check this page out on the differences between [Authentication and Authorization](https://auth0.com/docs/get-started/identity-fundamentals/authentication-and-authorization).
+* Add [Authorization Security Rules](https://firebase.google.com/docs/rules/rules-and-auth) to restrict access to our database to authenticated users. Check this page out on the differences between [Authentication and Authorization](https://auth0.com/docs/get-started/identity-fundamentals/authentication-and-authorization).
 
 This will allow us to specify which collections and documents users have access to and the actions they are allowed to perform on these collections. 
 
