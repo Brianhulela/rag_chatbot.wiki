@@ -8,6 +8,7 @@ Create a [Firebase Firestore Database](https://firebase.google.com/docs/firestor
 This will allow us to specify which collections and documents users have access to and the actions they are allowed to perform on these collections. 
 
 ## Collections
+These are the basic collections we need to create with the attributes. We may extend these collections or the attributes for more features and more advanced functionality.
 
 **Users**
 * `email`
