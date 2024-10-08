@@ -10,7 +10,7 @@ Connect the app to OpenAI GPT-4 to handle user input and generate chatbot respon
 2. **Create Backend API Endpoint**
 We use [AWS Lambda](https://docs.aws.amazon.com/lambda/) or [Firebase Cloud Functions](https://firebase.google.com/docs/functions).
 
-`Firebase Cloud Functions a  better options since it already integrates directly with our Firestore database and Firebase Authentication`. Consider these tutorials on how to setup `Firebase Cloud Functions` with the `OpenAI` API.
+`Firebase Cloud Functions might be a better option since it already integrates directly with our Firestore database and Firebase Authentication`. Consider these tutorials on how to setup `Firebase Cloud Functions` with the `OpenAI` API.
 
 * [Tutorial 0](https://medium.com/firebase-developers/mastering-firebase-cloud-functions-and-openai-in-a-react-app-a-step-by-step-guide-1dfa58176009)
 * [Tutorial 1](https://medium.com/@makiex/how-to-safely-use-openai-in-your-app-with-firebase-cloud-functions-10a55ba95d11)
